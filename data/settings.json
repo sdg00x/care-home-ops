@@ -1,0 +1,17 @@
+{
+  "beds": 42,
+  "on_cost_rate": 0.21,
+  "overhead_per_bed_week": 265,
+  "target_margin": 0.15,
+  "shift_weights": {
+    "early": 0.45,
+    "late": 0.35,
+    "night": 0.2
+  },
+  "direct_care_ratio": 0.75,
+  "min_staff": {
+    "early": 6,
+    "late": 5,
+    "night": 3
+  }
+}
